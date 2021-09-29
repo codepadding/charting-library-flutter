@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "build": "parcel build src/tvchart.html --public-url ./ --no-content-hash --no-source-maps"
+    "build": "node init && parcel build src/tvchart.html --public-url ./ --no-content-hash --no-source-maps"
   },
   "author": "Andree Yosua",
   "license": "MIT-0",
